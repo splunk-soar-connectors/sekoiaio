@@ -169,7 +169,9 @@ class SekoiaioConnector(BaseConnector):
         action_result = self.add_action_result(ActionResult(dict(param)))
         self.save_progress("Start Connecting to endpoint ..... !!")
         headers = {"Authorization": f"Bearer {self.api_key}"}
-        ret_val, response = self._make_rest_call("/v1/auth/validate", action_result, params=None, headers=headers)
+        ret_val, response = self._make_rest_call(
+            "/v1/auth/validate", action_result, params=None, headers=headers
+        )
 
         if phantom.is_fail(ret_val):
             self.save_progress(f"Test Connectivity Failed. {consts.DOCUMENTATION_LOG}")
@@ -186,8 +188,13 @@ class SekoiaioConnector(BaseConnector):
         # Take a look at
         # /cti/develop/rest_api/intelligences/Indicators
         value, type_ = param.get("value", ""), param.get("type", "")
-        params, headers = {"value": value, "type": type_}, {"Authorization": f"Bearer {self.api_key}"}
-        ret_val, response = self._make_rest_call("/v2/inthreat/indicators", action_result, params=params, headers=headers)
+        params, headers = (
+            {"value": value, "type": type_},
+            {"Authorization": f"Bearer {self.api_key}"},
+        )
+        ret_val, response = self._make_rest_call(
+            "/v2/inthreat/indicators", action_result, params=params, headers=headers
+        )
 
         if phantom.is_fail(ret_val):
             return action_result.get_status()
@@ -204,14 +211,19 @@ class SekoiaioConnector(BaseConnector):
         return action_result.set_status(phantom.APP_SUCCESS)
 
     def _handle_get_indicator_context(self, param):
-        self.save_progress(f"In get indicator context action handler for: {self.get_action_identifier()}")
+        self.save_progress(
+            f"In get indicator context action handler for: {self.get_action_identifier()}"
+        )
         action_result = self.add_action_result(ActionResult(dict(param)))
 
         # This 2 required parameters to requests this endpoint
         # Take a look at
         # cti/develop/rest_api/intelligence/Indicators/operation/get_indicator_context_resource
         value, type_ = param.get("value", ""), param.get("type", "")
-        params, headers = {"value": value, "type": type_}, {"Authorization": f"Bearer {self.api_key}"}
+        params, headers = (
+            {"value": value, "type": type_},
+            {"Authorization": f"Bearer {self.api_key}"},
+        )
         ret_val, response = self._make_rest_call(
             "/v2/inthreat/indicators/context",
             action_result,
@@ -242,9 +254,14 @@ class SekoiaioConnector(BaseConnector):
             param.get("type", ""),
             param.get("limit", 20),
         )
-        params, headers = {"value": value, "type": type_, "limit": limit}, {"Authorization": f"Bearer {self.api_key}"}
+        params, headers = (
+            {"value": value, "type": type_, "limit": limit},
+            {"Authorization": f"Bearer {self.api_key}"},
+        )
         # make rest call
-        ret_val, response = self._make_rest_call("/v2/inthreat/observables", action_result, params=params, headers=headers)
+        ret_val, response = self._make_rest_call(
+            "/v2/inthreat/observables", action_result, params=params, headers=headers
+        )
 
         if phantom.is_fail(ret_val):
             return action_result.get_status()
