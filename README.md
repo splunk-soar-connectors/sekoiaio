@@ -1,7 +1,7 @@
 # Sekoia
 
 Publisher: SEKOIA.IO <br>
-Connector Version: 1.0.2 <br>
+Connector Version: 1.1.0 <br>
 Product Vendor: SEKOIA.IO <br>
 Product Name: sekoia.io <br>
 Minimum Product Version: 7.0.0
