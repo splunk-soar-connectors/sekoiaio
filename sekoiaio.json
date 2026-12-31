@@ -7,7 +7,10 @@
     "logo": "logo_sekoiaio.svg",
     "logo_dark": "logo_sekoiaio_dark.svg",
     "product_name": "sekoia.io",
-    "python_version": "3",
+    "python_version": "3.9, 3.13",
+    "pip313_dependencies": {
+        "wheel": []
+    },
     "product_version_regex": ".*",
     "publisher": "SEKOIA.IO",
     "license": "Copyright (c) 2023-2025 SEKOIA.IO",
@@ -16,7 +19,7 @@
     "package_name": "phantom_sekoiaio",
     "fips_compliant": false,
     "main_module": "sekoiaio_connector.py",
-    "min_phantom_version": "6.1.1.211",
+    "min_phantom_version": "7.0.0",
     "app_wizard_version": "1.0.0",
     "configuration": {
         "base_url": {

@@ -1,10 +1,10 @@
 # Sekoia
 
-Publisher: SEKOIA.IO \
-Connector Version: 1.0.2 \
-Product Vendor: SEKOIA.IO \
-Product Name: sekoia.io \
-Minimum Product Version: 6.1.1.211
+Publisher: SEKOIA.IO <br>
+Connector Version: 1.0.2 <br>
+Product Vendor: SEKOIA.IO <br>
+Product Name: sekoia.io <br>
+Minimum Product Version: 7.0.0
 
 This app will interact with SEKOIA.IO
 
@@ -58,16 +58,16 @@ VARIABLE | REQUIRED | TYPE | DESCRIPTION
 
 ### Supported Actions
 
-[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration \
-[get indicator](#action-get-indicator) - Get an indicator according to some criteria \
-[get indicator context](#action-get-indicator-context) - Get the context of an indicator \
+[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration <br>
+[get indicator](#action-get-indicator) - Get an indicator according to some criteria <br>
+[get indicator context](#action-get-indicator-context) - Get the context of an indicator <br>
 [get observable](#action-get-observable) - Get an observable according to some criteria
 
 ## action: 'test connectivity'
 
 Validate the asset configuration for connectivity using supplied configuration
 
-Type: **test** \
+Type: **test** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -82,7 +82,7 @@ No Output
 
 Get an indicator according to some criteria
 
-Type: **investigate** \
+Type: **investigate** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -109,7 +109,7 @@ action_result.summary.num_data | numeric | | |
 
 Get the context of an indicator
 
-Type: **investigate** \
+Type: **investigate** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -136,7 +136,7 @@ action_result.summary.num_data | numeric | | |
 
 Get an observable according to some criteria
 
-Type: **investigate** \
+Type: **investigate** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -165,7 +165,7 @@ ______________________________________________________________________
 
 Auto-generated Splunk SOAR Connector documentation.
 
-Copyright 2025 Splunk Inc.
+Copyright 2026 Splunk Inc.
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
