@@ -1,4 +1,4 @@
-# File: sekoiaio_connector.py
+# This source file is sekoiaio_connector.py.
 #
 # Copyright (c) 2023-2025 SEKOIA.IO
 #

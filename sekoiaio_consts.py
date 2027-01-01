@@ -1,4 +1,4 @@
-# File: sekoiaio_consts.py
+# This source file is sekoiaio_consts.py.
 #
 # Copyright (c) 2023-2025 SEKOIA.IO
 #
